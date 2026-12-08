@@ -1,0 +1,30 @@
+[
+  {
+    "name": "Dambıl 10 kg",
+    "category": "Ağırlık",
+    "price": 890,
+    "description": "Altıgen kauçuk başlık ve dokulu metal tutuşa sahip tekli dambıl.",
+    "image": "assets/images/dumbbell.png"
+  },
+  {
+    "name": "Kettlebell 12 kg",
+    "category": "Ağırlık",
+    "price": 1250,
+    "description": "Geniş saplı döküm kettlebell. Salınım ve taşıma egzersizleri için.",
+    "image": "assets/images/kettlebell.png"
+  },
+  {
+    "name": "Direnç Bandı",
+    "category": "Aksesuar",
+    "price": 320,
+    "description": "Isınma ve direnç egzersizleri için orta sertlikte kapalı bant.",
+    "image": "assets/images/band.png"
+  },
+  {
+    "name": "Atlama İpi",
+    "category": "Aksesuar",
+    "price": 275,
+    "description": "Ayarlanabilir kablolu atlama ipi. Kardiyo ve ısınma için.",
+    "image": "assets/images/rope.png"
+  }
+]
